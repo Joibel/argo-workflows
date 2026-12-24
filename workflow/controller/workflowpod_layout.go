@@ -10,7 +10,7 @@ import (
 	"github.com/argoproj/argo-workflows/v4/workflow/common"
 )
 
-// podLayout concentrates every init-less-pod (beta) divergence in pod
+// podLayout concentrates every init-less-pod divergence in pod
 // construction. The concrete layout is chosen ONCE, in newPodBuilder, and
 // stored on podBuilder; build() reaches every layout-specific decision through
 // this interface, so the two pod shapes (legacy init+wait, init-less
@@ -115,7 +115,7 @@ func (legacyLayout) wireArtifactPlugins(ctx context.Context, pb *podBuilder, pod
 
 func (legacyLayout) decorateUserContainer(c *apiv1.Container, hasAuxCtr bool) {}
 
-// initlessLayout is the opt-in (beta) pod shape: no init container; a
+// initlessLayout is the opt-in pod shape: no init container; a
 // `supervisor` container runs concurrently with main and takes on both the
 // legacy init container's pre-main work and `wait`'s post-main work, and the
 // argoexec binary reaches user containers through an image volume.

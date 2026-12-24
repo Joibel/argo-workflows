@@ -450,7 +450,7 @@ FailedPodRestartConfig configures automatic restart of pods that fail before ent
 
 ## InitlessPodConfig
 
-InitlessPodConfig configures the init-less pod layout. BETA — off by default and may change in incompatible ways in future minor releases before being promoted to stable. See Config.InitlessPod.
+InitlessPodConfig configures the init-less pod layout. See Config.InitlessPod.
 
 ### Fields
 

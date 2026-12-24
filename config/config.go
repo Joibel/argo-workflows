@@ -146,10 +146,7 @@ type Config struct {
 	InitlessPod *InitlessPodConfig `json:"initlessPod,omitempty"`
 }
 
-// InitlessPodConfig configures the init-less pod layout.
-//
-// BETA — off by default and may change in incompatible ways in future minor
-// releases before being promoted to stable. See Config.InitlessPod.
+// InitlessPodConfig configures the init-less pod layout. See Config.InitlessPod.
 type InitlessPodConfig struct {
 	// Enabled selects the init-less pod layout for all workflow pods scheduled by this controller.
 	// Default is false (legacy pod layout with argoexec init container).
