@@ -2,12 +2,9 @@
 
 > v4.1 and after
 
-!!! note "Beta"
-    Init-less pod mode is a beta feature.
-    It is off by default and may change in incompatible ways in future minor releases before being promoted to stable.
-    The legacy pod layout (init + wait) remains the default and is unchanged.
-
 Init-less pod mode is an **opt-in** controller-wide pod layout that eliminates the `argoexec init` container.
+It is off by default; the legacy pod layout (`init` + `wait`) remains the default.
+It was beta in v4.1 and is stable from v4.2.
 It relies on Kubernetes [image volumes](https://kep.k8s.io/4639), which are Beta (feature-gate opt-in) from Kubernetes 1.33 and enabled by default from 1.35 onwards.
 
 ## Why

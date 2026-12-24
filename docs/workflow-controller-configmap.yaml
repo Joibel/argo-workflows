@@ -455,7 +455,7 @@ data:
   #   # Maximum number of automatic restarts per node before giving up. Default 3.
   #   maxRestarts: 3
 
-  # InitlessPod (beta) selects the init-less pod layout for all workflow pods scheduled by this controller.
+  # InitlessPod selects the init-less pod layout for all workflow pods scheduled by this controller.
   # It needs Kubernetes image volumes on every node that runs workflow pods, see docs/initless-pod.md
   # initlessPod: |
   #   enabled: true
